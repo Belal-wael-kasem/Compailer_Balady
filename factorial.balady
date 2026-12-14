@@ -1,0 +1,16 @@
+# Recursion + functions with parameters and return values
+sheel fact(n) {
+    lawSamaht n <= 1 { rag3 1 }
+    rag3 n * fact(n - 1)
+}
+
+yalla i = 1
+tool i <= 5 {
+    ehky "fact(" + "n) computed"
+    ehky fact(i)
+    i = i + 1
+}
+ehky 2 + 3 * 4
+ehky (2 + 3) * 4
+ehky 10 / 4
+ehky 1 < 2

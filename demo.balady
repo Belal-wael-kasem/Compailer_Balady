@@ -1,0 +1,9 @@
+# Compailer_Balady demo
+sheel square(n) {
+    rag3 n * n
+}
+yalla x = 5
+tool x > 0 {
+    lawSamaht x % 2 == 0 { ehky square(x) } walaa { ehky "odd" }
+    x = x - 1
+}
